@@ -5,7 +5,7 @@ run but must not leak state across runs. Long lived processes such as the
 dashboard editor validator (esphome vscode --ace) call CORE.reset() and
 then revalidate, so state stored outside CORE.data would raise false
 "Only one ... is allowed" errors on every validation after the first.
-Regression test for https://github.com/ratgdo/esphome-ratgdo/issues/625.
+Regression test for https://github.com/asnyder2048/esphome-ratgdo/issues/625.
 """
 
 from collections.abc import Generator

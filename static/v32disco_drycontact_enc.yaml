@@ -33,7 +33,7 @@ dashboard_import:
 
 packages:
   remote_package:
-    url: https://github.com/ratgdo/esphome-ratgdo
+    url: https://github.com/asnyder2048/esphome-ratgdo
     ref: main
     files: [base_drycontact_enc.yaml]
     refresh: 1s

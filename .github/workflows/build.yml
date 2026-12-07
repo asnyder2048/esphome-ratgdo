@@ -165,7 +165,7 @@ jobs:
           restore-keys: |
             ccache-${{ matrix.firmware.file }}-
       - name: Build firmware
-        uses: ratgdo/esphome-build-action@main
+        uses: asnyder2048/esphome-build-action@main
         id: esphome-build
         with:
           yaml-file: ${{ matrix.firmware.file }}
