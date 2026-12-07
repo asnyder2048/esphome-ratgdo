@@ -49,7 +49,7 @@ class TestGetPRInfo:
             "pull_request": {
                 "head": {
                     "ref": "fix-something",
-                    "repo": {"full_name": "ratgdo/esphome-ratgdo"},
+                    "repo": {"full_name": "asnyder2048/esphome-ratgdo"},
                 }
             }
         }
@@ -64,7 +64,7 @@ class TestGetPRInfo:
         ):
             branch, fork_repo = update_refs_for_ci.get_pr_info()
             assert branch == "fix-something"
-            assert fork_repo == "ratgdo/esphome-ratgdo"
+            assert fork_repo == "asnyder2048/esphome-ratgdo"
 
     def test_push_to_branch(self):
         """Test push to a branch."""

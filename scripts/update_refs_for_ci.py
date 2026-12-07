@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 import sys
 
-RATGDO_REPO = "ratgdo/esphome-ratgdo"
+RATGDO_REPO = "asnyder2048/esphome-ratgdo"
 
 
 def get_pr_info() -> tuple[str, str | None]:
@@ -64,7 +64,7 @@ def main():
         if (
             "external_components:" in content
             and "type: git" in content
-            and "ratgdo/esphome-ratgdo" in content
+            and "asnyder2048/esphome-ratgdo" in content
         ):
             # Replace the git source with local source, preserving indentation
             # This matches the exact structure: type: git, url: ..., ref: ...
@@ -84,7 +84,7 @@ def main():
             )
 
         # Update remote_package to use local packages as a list
-        if "remote_package:" in content and "ratgdo/esphome-ratgdo" in content:
+        if "remote_package:" in content and "asnyder2048/esphome-ratgdo" in content:
             # Replace the entire remote_package with a list of local includes
             def replace_remote_package(match):
                 files = match.group(1)
