@@ -173,7 +173,7 @@ packages:
         """Test removing package_import_url from dashboard_import."""
         yaml_content = """
 dashboard_import:
-  package_import_url: github://ratgdo/esphome-ratgdo/v2board.yaml@main
+  package_import_url: github://asnyder2048/esphome-ratgdo/v2board.yaml@main
 """
         yaml_file = tmp_path / "test.yaml"
         yaml_file.write_text(yaml_content)
@@ -200,7 +200,7 @@ external_components:
     refresh: 1s
 
 dashboard_import:
-  package_import_url: github://ratgdo/esphome-ratgdo/v25board.yaml@main
+  package_import_url: github://asnyder2048/esphome-ratgdo/v25board.yaml@main
 
 packages:
   remote_package:

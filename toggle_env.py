@@ -86,8 +86,8 @@ def toggle_env(mode, ref="softserial-killer"):
             )
         # 3. Handle dashboard_import branch suffix update
         new_content = re.sub(
-            r"package_import_url: github://ratgdo/esphome-ratgdo/([^@\n]+)(?:@[^\n]+)?",
-            f"package_import_url: github://ratgdo/esphome-ratgdo/\\1@{ref}",
+            r"package_import_url: github://asnyder2048/esphome-ratgdo/([^@\n]+)(?:@[^\n]+)?",
+            f"package_import_url: github://asnyder2048/esphome-ratgdo/\\1@{ref}",
             new_content,
         )
 
